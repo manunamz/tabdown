@@ -1,0 +1,15 @@
+Practice loop
+Synthesized exercise
+https://example.com/watch
+Tuning, low to high: E2 A2 D3 G3 B3 E4
+Capo: 0; fret numbers are relative to the capo.
+Times are seconds from the start of the source. Stacked numbers sound together.
+
+sec  0.00 0.50 1.00 1.50 2.00 2.50 3.00 3.50 4.00
+E4  |---------------0-----------------------------|
+B3  |----------1---------0---------7<19>5/---7----|
+G3  |-----2-------------------0-------------------|
+D3  |---------------------------------------------|
+A2  |0--------------------------------------------|
+E2  |--------------------3------------------------|
+

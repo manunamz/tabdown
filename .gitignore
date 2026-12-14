@@ -1,0 +1,18 @@
+node_modules/
+.yarn/*
+.pnp.*
+dist/
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
+*.tmp.*
+coverage/
+.nyc_output/
+test-results/
+playwright-report/
+
+# copied in by the alphaTab Vite plugin
+public/font/
+public/soundfont/

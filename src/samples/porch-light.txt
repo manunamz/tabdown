@@ -1,0 +1,33 @@
+Title: Porch Light
+Tuning: E A D G B E
+Tempo: 96
+
+[Intro]
+   4/4
+   G             D/F#  Em      C             D
+   Q E E Q E E   Q E E Q E E   Q E E Q E E   Q E E  E E Q
+e|-------------|-------------|-------------|------------2-|
+B|-------3-----|-----------0-|-------1-----|-----3h-5-3---|
+G|-----0---0---|-----2---0---|-----0---0---|---2----------|
+D|---0-------0-|---0---------|---2-------2-|-0------------|
+A|-------------|-------2-----|-3-----------|--------------|
+E|-3-----------|-2-----0-----|-------------|--------------|
+
+
+[Verse]
+G              D/F#
+Screen door swinging on a summer hinge,
+Em                C
+somebody's radio across the fence,
+G                   D/F#
+we count the fireflies like they owe us rent
+C                  D
+and call it even when the evening ends
+
+[Chorus]
+C          G
+Leave the porch light on,
+D            Em
+I'll find my way along
+C            G           D
+the gravel and the gate I know by heart

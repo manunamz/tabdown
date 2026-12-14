@@ -1,0 +1,19 @@
+Title: Lantern Walk
+Tuning: E A D G B E
+Tempo: 92
+
+[Intro]
+   Am                 F
+   Q   E E Q   Q      E E E E E E Q
+e|-------------0----|-------------0----|
+B|-----1---1--------|-----1---1h3-1----|
+G|-------2----------|---2---2----------|
+D|------------------|-3----------------|
+A|-0----------------|------------------|
+E|------------------|------------------|
+
+[Verse]
+Am                F
+Lanterns down the river road,
+C                     G
+we walk until the dark turns gold

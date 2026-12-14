@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>tabdown</title>
+  <meta name="description" content="Plain-text guitar tab with a rhythm row, rendered as tab, sheet music, or both.">
+  <meta property="og:title" content="tabdown">
+  <meta property="og:description" content="Plain-text guitar tab with a rhythm row, rendered as tab, sheet music, or both.">
+  <meta property="og:image" content="/apple-touch-icon.png">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/src/app/style.css">
+</head>
+<body>
+  <header class="top">
+    <h1><img src="/logo/logo.svg" alt="" width="28" height="28"> tabdown</h1>
+    <div class="top-actions">
+      <button id="mute" class="icon" aria-pressed="false" title="Mute (M)" aria-label="Mute">🔊</button>
+      <button id="share" class="icon" title="Share" aria-label="Share">↗</button>
+    </div>
+  </header>
+
+  <section class="controls" aria-label="Settings">
+    <label>Sample
+      <select id="sample"></select>
+    </label>
+    <div class="seg" role="radiogroup" aria-label="View">
+      <button data-view="tab" role="radio">Tab</button>
+      <button data-view="score" role="radio">Staff</button>
+      <button data-view="both" role="radio">Both</button>
+    </div>
+    <label>Rhythm row
+      <select id="rhythm">
+        <option value="auto">auto-detect</option>
+        <option value="letters">letters (W H Q E S T)</option>
+        <option value="counts">counts (1 &amp; 2 &amp;)</option>
+        <option value="stems">stems (| |_| d o)</option>
+        <option value="seconds">seconds (yt-guitar-tabs)</option>
+        <option value="spacing">guess from spacing</option>
+        <option value="none">ignore rhythm</option>
+      </select>
+    </label>
+    <label>Tempo
+      <input id="tempo" type="number" min="20" max="300" step="1" placeholder="from text" inputmode="numeric">
+    </label>
+  </section>
+
+  <nav class="panes-switch" aria-label="Pane">
+    <button data-pane="edit">Edit</button>
+    <button data-pane="preview">Preview</button>
+  </nav>
+
+  <main class="panes">
+    <section class="pane edit" aria-label="Editor">
+      <textarea id="editor" spellcheck="false" autocapitalize="off" autocomplete="off" wrap="off" aria-label="Tab text"></textarea>
+      <div class="rewrite">
+        <button id="tidy" title="Line up rhythm marks, frets and lyrics (Shift+Alt+F)">Tidy</button>
+        <label class="check"><input type="checkbox" id="auto-tidy"> Tidy when I leave the editor</label>
+      </div>
+      <div class="rewrite">
+        <span>Rewrite rhythm row as</span>
+        <div class="rewrite-buttons">
+          <button data-rewrite="letters">letters</button>
+          <button data-rewrite="counts">counts</button>
+          <button data-rewrite="stems">stems</button>
+          <button data-rewrite="seconds">seconds</button>
+          <button data-rewrite="none">none</button>
+        </div>
+      </div>
+      <div class="rewrite">
+        <span>Export</span>
+        <div class="rewrite-buttons">
+          <button id="copy-abc" title="ABC notation, for abcjs and other ABC tools. Frets aren't kept.">Copy as ABC</button>
+          <button id="save-abc" title="ABC notation, for abcjs and other ABC tools. Frets aren't kept.">Save .abc</button>
+        </div>
+      </div>
+      <details class="cheat">
+        <summary>Rhythm row cheat sheet</summary>
+        <pre>letters   W H Q E S T = whole … 32nd · Q. dotted · E3 triplet
+counts    1 e &amp; a 2 e &amp; a … · 1 trip let for triplets
+stems     o whole · d half · | quarter · |' eighth · |'' 16th
+          |_|_| beamed eighths · |=| beamed 16ths · . dotted · 3|_|_| triplets
+seconds   sec 0.00 0.50 …  (yt-guitar-tabs export; add Tempo: for bars)
+
+A mark over no note is a rest. Headers: Tuning: E A D G B E · Capo: 2
+Tempo: 96 · Time: 3/4 · Rhythm: counts · [Section] names a bar.
+Techniques: 5h7 7p5 5/7 7\5 7b9 7b9r7 7~ x (7) &lt;12&gt; 7&lt;19&gt;</pre>
+      </details>
+      <button id="reset" class="quiet">Reset to sample</button>
+    </section>
+    <section class="pane preview" aria-label="Preview">
+      <ul id="warnings" class="warnings"></ul>
+      <div id="output"></div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="/src/app/main.js"></script>
+</body>
+</html>

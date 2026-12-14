@@ -1,0 +1,26 @@
+{
+  "name": "tabdown",
+  "private": true,
+  "license": "MIT",
+  "author": "manunamz",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Plain-text guitar tab with a rhythm row, rendered as tab, sheet music, or both.",
+  "packageManager": "yarn@4.18.1",
+  "scripts": {
+    "dev": "vite --port 5540 --strictPort",
+    "build": "vite build",
+    "demo": "vite build && vite preview --port 5541 --strictPort",
+    "test": "node --test test/*.test.js",
+    "e2e": "playwright test"
+  },
+  "dependencies": {
+    "@coderline/alphatab": "1.9.0"
+  },
+  "devDependencies": {
+    "@coderline/alphatab-vite": "1.9.0",
+    "@playwright/test": "1.65.1",
+    "abcjs": "6",
+    "vite": "7"
+  }
+}
